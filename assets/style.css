@@ -1,0 +1,106 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(12, 65, 49);
+    background-image: url(./Images/personIMG.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: top center;
+
+    height: 100vh;
+    color: #fff;
+    font-family: 'Rubik', sans-serif;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin: 0;
+
+    overflow: hidden;
+}
+
+body::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, .5);
+}
+
+.countdown-wrapper {
+    z-index: 1;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.title {
+    font-size: 60px;
+    margin: 0 0 40px;
+}
+
+.year {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 200px;
+    line-height: 1;
+    z-index: -1;
+    opacity: .2;
+}
+
+.coutdown {
+    display: flex;
+    transform: scale(2);
+    align-items: center;
+    justify-content: center;
+}
+
+.end-of-term {
+    display: none;
+    color: red;
+    margin: 0;
+    transform: scale(3);
+}
+
+.time {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 15px;
+}
+
+.time h2 {
+    margin: 0 0 5px;
+}
+
+@media (max-width: 500px) {
+    .title {
+        font-size: 45px;
+    }
+
+    .time {
+        margin: 5px;
+    }
+
+    .time h2 {
+        font-size: 12px;
+        margin: 0;
+    }
+
+    .time small {
+        font-size: 10px;
+    }
+
+    .end-of-term {
+        transform: scale(2);
+    }
+}
